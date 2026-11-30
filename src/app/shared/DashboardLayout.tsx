@@ -12,6 +12,9 @@ export default function DashboardLayout({ children }: { children: ReactNode }) {
           <Link href="/dashboard" className="underline">
             Dashboard
           </Link>
+          <Link href="/dashboard/profile" className="underline">
+            Profile
+          </Link>
         </nav>
       </header>
       <main>{children}</main>
